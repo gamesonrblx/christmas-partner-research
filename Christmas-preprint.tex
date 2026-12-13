@@ -1,0 +1,285 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.1in,top=1in,bottom=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Will You Bring a Girl Home This Christmas?},
+ pdfsubject={Family visits, invitation timing and regional parity}}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\source}[2]{\href{#1}{\textit{#2}}}
+% The margin label describes this manuscript. No repository ID is assigned.
+\AddToHookNext{shipout/background}{%
+  \put(42,-555){\rotatebox{90}{\color[gray]{0.48}\fontsize{17}{20}\selectfont
+  Preprint v1\quad [Social Science]\quad 13 Dec 2026}}}
+\begin{document}
+\vspace*{1.5em}
+\begin{center}
+{\LARGE\bfseries Will You Bring a Girl Home This Christmas?\par}
+\vspace{0.8em}
+{\large Family Visits, Invitation Timing, and Regional Parity\par}
+\vspace{1.7em}
+{\normalsize Independent research note\\[3pt]13 December 2026\par}
+\end{center}
+\begin{abstract}
+We study the distinction between bringing a partner home for the first time and spending Christmas Day with a partner's family. Using published aggregates from four surveys conducted between 2010 and 2025, we estimate the distribution of preferred invitation times, bound the discrepancy between company and venue, and examine regional variation. In a 2025 US survey of 1,000 people, 17\% of those in relationships reported plans to bring a partner home for the holidays for the first time. The median preferred wait before a holiday invitation was six months. In Great Britain in 2010, 10\% of adults planned to spend some of Christmas Day with a partner's family. The range across five regions was six percentage points, compared with eighteen across age groups. Under common age-specific rates, explaining the regional extremes by age alone requires a total variation distance of at least one third between the two age distributions. The surveys cover partners of any gender and do not identify an individual's probability of bringing a girlfriend home this Christmas.
+\par\medskip\noindent\textbf{Keywords:} social norms, family rituals, regional parity, partial identification.
+\end{abstract}
+
+\section{Introduction}
+A family asking whether to set another place may be asking two questions. The first concerns the number of people coming to dinner. The second concerns the status of a relationship. A couple can answer the first without having agreed on the second.
+
+The title adopts the phrasing of a family question. We use \emph{partner} throughout because the surveys do not identify the gender of the person being introduced. A first Christmas together may follow years of acquaintance with the family. Conversely, a first introduction can take place in a restaurant, leaving the question of who went home with whom unresolved.
+
+We distinguish three observables: a first holiday invitation from the host's perspective, time spent with a partner's family from the guest's perspective, and the location of the celebration. We ask how the answers differ, how expectations might shape them, and how much geographic variation remains to be explained. The practical objective is modest. An estimate of how many couples approve of an invitation is a poor basis for ordering a turkey.
+
+\begin{center}\small\itshape
+Preprint. This manuscript has not undergone peer review.
+\end{center}
+\newpage
+\section{Data and invitation timing}
+We selected public reports that distinguish an invitation, a companion or a venue and supply usable numerical results. This was a targeted search. Four sources met these criteria in our review: a US matchmaking survey \cite{us}, a British poll \cite{gb}, a seven-market European survey \cite{eu}, and a panel of affluent UK and US respondents \cite{alt}. The populations, years and questions differ, so we analyse each report separately. Calculations use published percentages and do not reconstruct individual responses.
+
+\subsection{First holiday visits}
+In 2025, Tawkify surveyed 1,000 Americans. Its first graphic reports that 17\% of respondents in relationships planned to bring a partner home for the holidays for the first time \cite{us}. The release does not state the subgroup size or clarify whether it includes all engaged and married respondents. Consequently, 170 is not a defensible count. The report describes 52\% of respondents as millennials and gives insufficient information to reconstruct selection probabilities. The estimate concerns this sample and the holiday period as a whole.
+
+\subsection{Distribution of preferred waiting times}
+A separate item asked how long a couple should date before an invitation to a holiday gathering. Let $T$ denote the selected waiting time in months, with an immediate invitation coded as zero. For category $k$, let $p_k$ be its published share and $t_k$ its duration. The cumulative distribution and lower median are
+\begin{equation}
+ \widehat F(t)=\sum_{k=1}^{7}p_k\,\mathbf{1}\{t_k\le t\},
+ \qquad \widehat t_{0.5}=\min\{t:\widehat F(t)\ge 0.5\}.
+ \label{eq:cdf}
+\end{equation}
+\begin{figure}[ht]
+\centering\small
+\newcommand{\mass}[1]{\makebox[165pt][l]{\rule{#1pt}{5.5pt}}}
+\begin{tabular}{@{}lcrr@{}}
+\toprule
+Wait & \multicolumn{1}{l}{Share choosing this wait} & Share & Cumulative\\
+\midrule
+Immediate &\mass{12}&3\%&3\%\\
+1 month &\mass{40}&10\%&13\%\\
+3 months &\mass{120}&30\%&43\%\\
+6 months &\mass{156}&39\%&82\%\\
+12 months &\mass{60}&15\%&97\%\\
+18 months &\mass{4}&1\%&98\%\\
+24 months &\mass{8}&2\%&100\%\\
+\bottomrule
+\end{tabular}
+\caption{Preferred waiting time in the 2025 US survey \cite{us}. Bars encode category shares. The cumulative column follows equation~\eqref{eq:cdf}.}
+\label{fig:wait}
+\end{figure}
+
+The cumulative share rises from 43\% at three months to 82\% at six. Six months is both the median and the mode. Exactly 39\% chose six months, while 57\% chose six months or longer. If each of the first three categories was rounded to the nearest percentage point, the latter share lies between 55.5\% and 58.5\%. This is a rounding bound, not a confidence interval. The item measures a preferred norm rather than observed behaviour.
+\newpage
+\section{Social expectations and family rituals}
+Ajzen's theory of planned behaviour distinguishes personal attitudes, perceived expectations and perceived control \cite{ajzen}. A guest might welcome an invitation, expect a parent to interpret it as a commitment, and still have no control over a work rota. A single question about readiness cannot separate these mechanisms.
+
+In a longitudinal study of dating students, Etcheverry and Agnew found that perceived network expectations predicted commitment after accounting for satisfaction, alternatives and investment \cite{norm}. Sezer et al.\ found that participants who reported Christmas rituals also reported greater enjoyment \cite{ritual}. These findings motivate a hypothesis about newcomers: a ritual may clarify who belongs while making uncertainty about a guest's status unusually visible. The family photograph requires a decision even when the couple would prefer to defer it.
+
+\begin{table}[ht]
+\centering\small
+\caption{Expectations and experiences in the 2025 US survey \cite{us}. Item bases and joint responses were not published. Multiple experiences may overlap.}
+\par\smallskip\label{tab:psy}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Reported belief or experience & Share\\
+\midrule
+Associated a holiday homecoming with making a relationship official &72\%\\
+Felt pressure to bring a partner before feeling ready &24\%\\
+Withheld a holiday invitation because of feeling unready &24\%\\
+Brought a partner home and later regretted it &26\%\\
+Felt judged by family over the choice of partner &20\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{What can be inferred from separate percentages?}
+For events $A$ and $B$ on the same respondent base, write $a=\Prob(A)$ and $b=\Prob(B)$. The intersection cannot exceed either marginal, and the union cannot exceed one. Thus
+\begin{equation}
+ \max(0,a+b-1)\leq\Prob(A\cap B)\leq\min(a,b).
+ \label{eq:bounds}
+\end{equation}
+If pressure and regret in Table~\ref{tab:psy} share a base, their overlap can be anywhere from 0\% to 24\%. Every pressured respondent could have regretted a visit, or none could have. Even linked responses would require information on timing and alternative explanations before supporting a causal interpretation.
+
+\subsection{Company and venue}
+In November and December 2018, Altiant asked 205 UK and 207 US members of its affluent and high-net-worth panel about Christmas Day or an equivalent feast day \cite{alt}. Respondents could select several companions. A separate item asked where they intended to celebrate. Let $F$ denote naming the partner's immediate family as companions, and $H$ naming a home belonging to a member of that family as the venue. Write $f=\Prob(F)$ and $h=\Prob(H)$. Substituting $A=F$ and $B=H^c$ in equation~\eqref{eq:bounds} gives
+\begin{equation}
+ \max(0,f-h)\leq\Prob(F\cap H^c)\leq\min(f,1-h).
+ \label{eq:venue}
+\end{equation}
+\newpage
+\begin{table}[t]
+\centering\small
+\caption{Planned company and venue among affluent panellists \cite{alt}. The final column gives bounds from equation~\eqref{eq:venue} using the published percentages.}
+\par\smallskip\label{tab:venue}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Market & Base & With family $F$ & At their home $H$ & $F$ without $H$\\
+\midrule
+UK & 205 & 21\% & 9\% & 12\%--21\%\\
+US & 207 & 22\% & 13\% & 9\%--22\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+Even if every UK respondent who chose that venue also named the family, at least $21-9=12$ percentage points of the panel named the family without choosing that venue (Table~\ref{tab:venue}). The corresponding US minimum is nine points. Allowing half a point of rounding per input lowers the floors to eleven and eight points. The discrepancy could arise if the couple hosted both families or met at a restaurant. The panel cannot establish an income effect.
+
+\section{Socioeconomic and demographic variation}
+On 2--3 December 2010, YouGov asked 1,916 adults in Great Britain whom they planned to spend Christmas Day with \cite{gb}. Multiple answers were possible. Ten per cent selected a partner's family. The denominator includes adults without partners.
+
+\begin{table}[ht]
+\centering\small
+\caption{Planned Christmas Day contact with a partner's family in Great Britain \cite{gb}. Each grouping reuses the same sample. Reported social grades cover 1,886 adults.}
+\par\smallskip\label{tab:gb}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Dimension & Group & Raw base & Weighted base & Share\\
+\midrule
+All & Adults & 1,916 & 1,916 & 10\%\\
+\midrule
+Age & 18--24 &132&229&9\%\\
+& 25--39 &449&493&20\%\\
+& 40--59 &793&658&9\%\\
+& 60 or older &542&536&2\%\\
+\midrule
+Gender & Male &918&932&13\%\\
+& Female &998&984&7\%\\
+\midrule
+Social grade & ABC1 &1,194&1,075&11\%\\
+& C2DE &692&811&9\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The 18-point age gap in Table~\ref{tab:gb} could reflect partnership patterns, surviving relatives, hosting responsibilities or the classification of long-standing in-laws. Cross-sectional data cannot show how individuals change with age. The six-point gender gap describes respondents. Inferring who brought a girlfriend home would require information on both partners and the host.
+
+The two social grades differ by two points. British social grade typically reflects the chief income earner's occupation and employment status \cite{mrs}. It measures neither fares nor disposable income. In a Dutch study, longer working and commuting hours were associated with less frequent contact between adult children and parents \cite{rubin}. This suggests measuring travel time and paid leave directly in a Christmas study.
+\newpage
+\section{Regional parity}
+We define parity as equality of the reported shares across the five areas in the British poll. Equality of plans would not establish equal opportunities to travel. Let $p_r$ be the percentage for region $r$, and let $w_r$ be its published weighted base. Define the weighted mean and mean absolute deviation as
+\begin{equation}
+ m=\frac{\sum_r w_r p_r}{\sum_r w_r},\qquad
+ D=\frac{\sum_r w_r |p_r-m|}{\sum_r w_r}.
+ \label{eq:parity}
+\end{equation}
+
+\begin{figure}[ht]
+\centering\small
+\setlength{\unitlength}{1pt}
+\begin{picture}(390,118)
+\put(105,19){\line(1,0){208}}
+\multiput(105,15)(52,0){5}{\line(0,1){4}}
+\put(105,4){\makebox(0,0){0\%}}
+\put(157,4){\makebox(0,0){4\%}}
+\put(209,4){\makebox(0,0){8\%}}
+\put(261,4){\makebox(0,0){12\%}}
+\put(313,4){\makebox(0,0){16\%}}
+\multiput(235,20)(0,4){23}{\line(0,1){2}}
+\put(355,115){\makebox(0,0){\footnotesize Raw / weighted}}
+\newcommand{\regionrow}[5]{%
+ \put(0,#1){\makebox(0,0)[l]{#2}}
+ \put(105,#1){\line(1,0){#3}}
+ \put(\the\numexpr105+#3\relax,#1){\circle*{4}}
+ \put(\the\numexpr112+#3\relax,#1){\makebox(0,0)[l]{#4\%}}
+ \put(355,#1){\makebox(0,0){#5}}}
+\regionrow{101}{London}{143}{11}{260 / 246}
+\regionrow{84}{Rest of South}{130}{10}{633 / 626}
+\regionrow{67}{Midlands / Wales}{91}{7}{373 / 410}
+\regionrow{50}{North}{169}{13}{476 / 466}
+\regionrow{33}{Scotland}{104}{8}{174 / 168}
+\end{picture}
+\caption{Planned contact with a partner's family by region, Great Britain, 2010 \cite{gb}. The dashed line is the published national share of 10\%. The final column shows sample bases.}
+\label{fig:regions}
+\end{figure}
+
+Equation~\eqref{eq:parity} gives $m=10.04\%$ and $D=1.69$ points. Equal regional weights yield $9.80\%$ and $1.84$ points. The North and Midlands/Wales differ by six points. Omitting one area at a time leaves a range of four to six points. Rounding alone permits a full-sample spread of five to seven points.
+
+For scale, an independent simple random sampling benchmark for the two extremes gives a standard error of $\sqrt{13(87)/476+7(93)/373}=2.03$ points. Doubling the variance gives 2.87 points. These calculations omit survey design effects and selection of the extremes. They cannot establish a population ranking.
+
+\subsection{Could age composition alone account for the gap?}
+Assume the two extreme regions share the national age-specific rates $q=(9,20,9,2)$ in the order in Table~\ref{tab:gb}. For regional age distributions $a,b$ expressed as proportions, define $\tv(a,b)=\tfrac12\sum_j|a_j-b_j|$. Then
+\begin{equation}
+ \bigl|(a-b)^\top q\bigr|\leq
+ \bigl(\max_j q_j-\min_j q_j\bigr)\,\tv(a,b).
+ \label{eq:tv}
+\end{equation}
+The positive and negative parts of $a-b$ each have mass $\tv(a,b)$. Assigning all positive mass to the highest rate and all negative mass to the lowest gives the upper bound. Reversing them gives its negative.
+
+Thus a six-point gap requires $\tv(a,b)\geq6/18=1/3$. With rounding, the conservative floor is $5/19\approx26\%$. These are necessary conditions under the model, ignoring sampling error. The published table does not cross age with region, so the actual distance remains unknown.
+\newpage
+\section{Cross-national evidence}
+YouGov's November 2014 EuroTrack survey asked whom respondents expected to spend the \emph{majority} of Christmas Day with \cite{eu}. This wording excludes short visits that the British multiple-response question could capture. The seven equally weighted markets average 7\%. Their range falls from six to four percentage points if either Denmark or Germany is omitted. The difference between Britain's 2010 and 2014 results cannot identify a time trend.
+
+\begin{table}[ht]
+\centering\small
+\caption{Majority of Christmas Day with a partner's family, 20--26 November 2014 \cite{eu}. The full samples total 7,139. A celebrant filter is stated for preceding attitudes, but the base for the final companion item is not restated.}
+\par\smallskip\label{tab:eu}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Survey market & Full sample & Partner's family\\
+\midrule
+Great Britain &1,641&6\%\\
+Germany &1,032&4\%\\
+France &1,009&8\%\\
+Denmark &1,015&10\%\\
+Sweden &1,016&8\%\\
+Finland &876&6\%\\
+Norway &550&7\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Discussion}
+The most direct survey measures intentions among partnered respondents. The geographically detailed surveys are older and measure a different event. The affluent panel demonstrates how even the same people can give different answers about companions and venue. None of these data establishes actual attendance on 25 December 2026.
+
+\subsection{A prospective design}
+Recruit adults before invitations go out, including adults without partners. Identify a focal household in advance. With separate consent, ask partners privately about previous visits, expected approval, work schedules, accommodation and fares. Let $E$ denote a relationship with no previous joint Christmas visit to that household, $I$ an invitation, $A$ mutual agreement, and $V$ attendance via that invitation on Christmas Day. The probability of this pathway factorises as
+\begin{equation}
+ \Prob(E,I,A,V)=\Prob(E)\Prob(I\mid E)\Prob(A\mid E,I)\Prob(V\mid E,I,A).
+ \label{eq:chain}
+\end{equation}
+Follow up after Christmas to record cancellations and unplanned visits separately. Distinguish a first family meeting from a first Christmas. Ask about partner gender directly and optionally. Standardise regional comparisons to a common age distribution and specify a meaningful tolerance for parity before analysis. These data have yet to be collected.
+\newpage
+\section{Conclusion}
+In the closest survey, about one in six partnered respondents planned a first holiday homecoming. The median preferred wait was six months. Neither result tells a particular family how many people will arrive. For a household facing an urgent catering decision, the shortest valid questionnaire remains “Should we set another place?”
+
+\paragraph{Data and reproducibility.}
+The accompanying \texttt{analysis.py} contains the transcribed public aggregates and reproduces the numerical results with Python's standard library. Sources were consulted on 13 December 2026. No private records or simulated respondents were used. The manuscript and calculations were prepared with OpenAI Codex.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{5pt}
+\bibitem{us}
+Temple, B. (2025, December 3). \emph{The holiday plus-one rulebook: When is it too soon to bring a date home?} Tawkify. Updated March 26, 2026. See graphics 1 and 2 and methodology. \href{https://tawkify.com/blog/dating/holiday-dating-timeline-survey}{Survey report}. \href{https://tawkify.kinsta.cloud/wp-content/uploads/2025/12/couple-dating-scaled.webp}{\underline{First graphic}} and \href{https://tawkify.kinsta.cloud/wp-content/uploads/2025/12/families-react.webp}{\underline{second graphic}}.
+
+\bibitem{gb}
+YouGov. (2010). \emph{Christmas Day family survey.} Great Britain, 2--3 December. Single-page cross-tabulation, partner’s family row. \href{https://ygo-assets-websites-editorial-emea.yougov.net/documents/YG-YouGov-Life-Christmas-Day_6_Family_4mOMvyY.pdf}{Original table}.
+
+\bibitem{eu}
+YouGov. (2014). \emph{November EuroTrack Christmas survey.} Seven European markets, 20--26 November. Final item on Christmas Day companions. \href{https://cdn.yougov.com/cumulus_uploads/document/u9prscml0t/November_Eurotrack_Xmas_Website.pdf}{Original table}.
+
+\bibitem{alt}
+Altiant. (2018). \emph{Christmas habits among affluent/HNWIs: US--UK.} LuxuryOpinions panel. Study background and results, pp. 2--4. \href{https://static1.squarespace.com/static/5436c7bae4b0193dcc7fd95e/t/5c1a294370a6ad997f98113e/1545218375034/Christmas\%2Bsnapshot.pdf}{Survey report}.
+
+\bibitem{ajzen}
+Ajzen, I. (1991). The theory of planned behavior. \emph{Organizational Behavior and Human Decision Processes, 50}(2), 179--211. \href{https://doi.org/10.1016/0749-5978(91)90020-T}{doi:10.1016/0749-5978(91)90020-T}.
+
+\bibitem{norm}
+Etcheverry, P. E., \& Agnew, C. R. (2004). Subjective norms and the prediction of romantic relationship state and fate. \emph{Personal Relationships, 11}(4), 409--428. \href{https://doi.org/10.1111/j.1475-6811.2004.00090.x}{doi:10.1111/j.1475-6811.2004.00090.x}.
+
+\bibitem{ritual}
+Sezer, O., Norton, M. I., Gino, F., \& Vohs, K. D. (2016). Family rituals improve the holidays. \emph{Journal of the Association for Consumer Research, 1}(4), 509--526. \href{https://doi.org/10.1086/688495}{doi:10.1086/688495}.
+
+\bibitem{mrs}
+Market Research Society. (n.d.). \emph{Social grade.} Classification guidance on household occupation and employment status. \href{https://www.mrs.org.uk/resources/social-grade}{Methodology}.
+
+\bibitem{rubin}
+Rubin, O. (2015). Contact between parents and adult children: The role of time constraints, commuting and automobility. \emph{Journal of Transport Geography, 49}, 76--84. \href{https://doi.org/10.1016/j.jtrangeo.2015.10.013}{doi:10.1016/j.jtrangeo.2015.10.013}.
+\end{thebibliography}
+\endgroup
+\end{document}
